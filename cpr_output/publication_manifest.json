@@ -1,10 +1,10 @@
 {
-  "actual_data_date": "20261228",
+  "actual_data_date": "20261229",
   "freshness": {
     "display": "Source session verified",
     "status": "known"
   },
-  "generated_at_utc": "2026-12-28T21:31:39+00:00",
+  "generated_at_utc": "2026-12-29T18:51:17+00:00",
   "history": {
     "cache_manifest": "bhavcopy_manifest.json",
     "cached_sessions": 252,
@@ -27,16 +27,16 @@
       "20260126",
       "20260115",
       "20251225",
-      "20251216"
+      "20251217"
     ],
-    "oldest_cached_date": "20251217",
+    "oldest_cached_date": "20251218",
     "requested_sessions": 252
   },
   "requested_date": null,
   "schema_version": 1,
   "source": {
     "attempted_dates": [
-      "20261228"
+      "20261229"
     ],
     "data_policy_version": 1,
     "mode": "latest_available",
